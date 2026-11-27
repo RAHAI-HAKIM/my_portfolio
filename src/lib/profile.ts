@@ -21,6 +21,7 @@ const schema = z.object({
   links: z.object({ github: z.string().url(), linkedin: z.string().url() }),
   cv: z.object({ en: z.string(), fr: z.string() }),
   analyticsToken: z.string().nullable(),
+  googleAnalyticsId: z.string().regex(/^G-[A-Z0-9]+$/).nullable(),
   leadership: z.array(
     z.object({
       period: z.string(),

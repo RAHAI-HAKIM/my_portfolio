@@ -37,6 +37,9 @@ cv:
 # Cloudflare Web Analytics token (free, no cookies). null turns it off.
 analyticsToken: null
 
+# Google Analytics 4 measurement ID (starts with G-). null turns it off.
+googleAnalyticsId: G-HXNQ2SZP3S
+
 leadership:
   - period: 2026–2027
     role: Head of IT Department
@@ -106,6 +109,6 @@ skills:
     items:
       - { name: Arabic (native), projects: [] }
       - { name: English (C1), projects: [] }
-      - { name: French (B2), projects: [] }
+      - { name: "French (B2, TCF)", projects: [] }
 
 interests: Football (registered with a regional club, ages 10–16), software engineering, software modeling.

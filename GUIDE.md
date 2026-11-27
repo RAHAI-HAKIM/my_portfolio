@@ -59,7 +59,6 @@ npm run build
 | --- | --- |
 | Your status changes (new role, internship found) | Edit `status` in `profile.yaml` |
 | The Waymark pilot finishes | Update `result` for `waymark` in `projects.yaml` and the Results section of `waymark.mdx`; update `status` in `profile.yaml` |
-| The TCF result arrives | Edit the French entry under `skills` in `profile.yaml` |
 | New grades | Add a line to `grades` under ENSIA in `profile.yaml`. The chart redraws itself |
 | A new role or club position | Add an entry at the top of `leadership` in `profile.yaml` |
 | A repo goes public | Set `links.repo` for the project in `projects.yaml`, and change `status` if it was `repo-coming` |
